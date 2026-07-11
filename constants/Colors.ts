@@ -14,3 +14,5 @@ export const colors: ThemeColors = {
   border: '#2a2a42',
   success: '#4CAF50',
 };
+
+export default colors;

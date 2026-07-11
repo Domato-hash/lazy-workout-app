@@ -4,7 +4,7 @@ import { Vibration } from 'react-native';
 export const useTimer = (initialDuration: number = 300) => {
   const [timerSeconds, setTimerSeconds] = useState<number>(initialDuration);
   const [isTimerActive, setIsTimerActive] = useState<boolean>(false);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   useEffect(() => {
     return () => {
